@@ -1,0 +1,1 @@
+{"path": "kbc/data/NELL", "model": "ComplEx", "regularizer": "N3", "optimizer": "Adagrad", "max_epochs": 100, "valid": 3.0, "rank": 1000, "batch_size": 1000, "reg": 0.05, "init": 0.001, "learning_rate": 0.1, "decay1": 0.9, "decay2": 0.999, "model_save_schedule": 50, "eval_only": false, "checkpoint": null, "dataset": "NELL", "data_shape": [63361, 400, 63361]}
